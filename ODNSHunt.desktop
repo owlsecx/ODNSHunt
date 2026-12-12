@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ODNSHunt
+GenericName=Fast DNS Subdomain Enumerator
+Comment=Fast multi-threaded DNS subdomain enumerator — wordlist brute-force, wildcard filter, CT logs & email-security TXT audit
+Exec=ODNSHunt
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=ORecon;
+Keywords=dns;subdomain;enumeration;wordlist;recon;odnshunt;
+StartupNotify=true
