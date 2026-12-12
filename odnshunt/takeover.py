@@ -5,7 +5,7 @@ from typing import Dict, List, Optional, Tuple
 from .dns_resolver import resolve_cname
 
 # ─────────────────────────────────────────────────────────────────────────────
-#  SUBDOMAIN TAKEOVER FINGERPRINTS  (NEW v1.1)
+#  SUBDOMAIN TAKEOVER FINGERPRINTS
 # ─────────────────────────────────────────────────────────────────────────────
 
 TAKEOVER_FINGERPRINTS: List[Tuple[str, str, str]] = [

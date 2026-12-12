@@ -15,7 +15,7 @@ from typing import Dict, List
 
 TOOL_META = {
     "tool":      "ODNSHunt",
-    "version":   "1.1",
+    "version":   "1.0",
     "developer": "khaled.s.haddad",
     "website":   "owlsec.org",
 }

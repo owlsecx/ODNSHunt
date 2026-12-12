@@ -5,7 +5,7 @@ from typing import Any, Dict
 from .dns_resolver import resolve_txt
 
 # ─────────────────────────────────────────────────────────────────────────────
-#  EMAIL SECURITY TXT ANALYZER  (NEW v1.1) — SPF / DMARC / DKIM hints
+#  EMAIL SECURITY TXT ANALYZER — SPF / DMARC / DKIM hints
 # ─────────────────────────────────────────────────────────────────────────────
 
 

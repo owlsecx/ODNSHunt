@@ -18,7 +18,7 @@ def banner():
   ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝
 """, C.CYAN, C.BOLD))
 
-    ver_line = "  Fast DNS Subdomain Enumerator  •  v1.1"
+    ver_line = "  Fast DNS Subdomain Enumerator  •  v1.0"
     dev_line = f"  Developer: {c('khaled.s.haddad', C.CYAN, C.BOLD)}   Website: {c('owlsec.org', C.CYAN, C.BOLD)}"
     feat = ("  Brute-force · Wildcard · CT Logs · AXFR · Email-Sec TXT · Takeover")
     print(c(ver_line, C.MAGENTA, C.BOLD))

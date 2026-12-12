@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "odnshunt"
-version = "1.1"
+version = "1.0"
 description = "Fast multi-threaded DNS subdomain enumerator — wordlist brute-force, wildcard filtering, CT logs, AXFR, SPF/DMARC/DKIM audit and takeover checks"
 readme = "README.md"
 requires-python = ">=3.8"
