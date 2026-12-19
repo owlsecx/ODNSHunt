@@ -20,9 +20,8 @@ def ct_harvest(domain: str, timeout: float = 10.0) -> List[str]:
     Returns a list of unique subdomain strings.
     """
     url = f"https://crt.sh/?q=%.{urllib.parse.quote(domain)}&output=json"
+    # crt.sh is a data source, not a scan target: verify its TLS certificate.
     ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode    = ssl.CERT_NONE
 
     subs: Set[str] = set()
     try:
