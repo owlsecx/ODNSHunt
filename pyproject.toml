@@ -8,7 +8,7 @@ version = "1.0"
 description = "Fast multi-threaded DNS subdomain enumerator — wordlist brute-force, wildcard filtering, CT logs, AXFR, SPF/DMARC/DKIM audit and takeover checks"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["dns", "subdomain", "enumeration", "recon", "osint", "ct-logs", "owlsec"]
 classifiers = [
