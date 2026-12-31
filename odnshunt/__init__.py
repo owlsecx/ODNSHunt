@@ -8,7 +8,7 @@
 # progress bar, session history and JSON/CSV/TXT/HTML exports.
 # Standard library only.
 
-__version__ = "v1.0"
+__version__ = "2.0.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"
